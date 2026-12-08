@@ -1,16 +1,99 @@
-# React + Vite
+## Installation & Setup
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Follow these steps to install and run Pusthora on your computer.
 
-Currently, two official plugins are available:
+### Prerequisites
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- [Node.js](https://nodejs.org/) v20.19.0 or newer
+- npm (included with Node.js)
+- Git
 
-## React Compiler
+### 1. Clone the Repository
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+git clone https://github.com/HeryTroop01/pusthora.git
+```
 
-## Expanding the Oxlint configuration
+Navigate to the project directory:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+cd pusthora
+```
+
+### 2. Run the Setup Script
+
+Run the automatic setup script:
+
+```bash
+node scripts/setup.cjs
+```
+
+The setup script automatically:
+
+- Creates the required application directories.
+- Creates the `.env` configuration file if it doesn't exist.
+- Generates secure application secrets.
+- Generates initial administrator credentials when needed.
+- Preserves existing configuration and application data.
+
+**Important:** If the setup script generates an administrator password, save it securely. The credentials are displayed in the terminal.
+
+### 3. Install Dependencies
+
+Install the required packages:
+
+```bash
+npm install
+```
+
+### 4. Build the Application
+
+Create the production frontend:
+
+```bash
+npm run build
+```
+
+### 5. Start Pusthora
+
+Launch the application:
+
+```bash
+npm start
+```
+
+The server will start on port `3000` by default.
+
+Open your browser and visit:
+
+```text
+http://localhost:3000
+```
+
+Log in using the administrator credentials generated during setup or your existing credentials.
+
+### Application Directories
+
+Pusthora automatically creates the following directories:
+
+| Directory | Purpose |
+|---|---|
+| `storage/pdfs/` | Stores uploaded PDF documents |
+| `storage/thumbnails/` | Stores PDF thumbnails |
+| `data/` | Stores the SQLite database and session data |
+| `backups/` | Stores application backups |
+
+### Updating Pusthora
+
+To update an existing installation:
+
+```bash
+git pull
+npm install
+npm run build
+npm start
+```
+
+Your existing PDFs, database, and configuration are preserved.
+
+**Note:** Keep your `.env` file private. Never upload it to GitHub or share your administrator credentials.
