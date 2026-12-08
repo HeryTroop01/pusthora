@@ -7,8 +7,9 @@ dotenv.config();
 
 const express = require("express");
 const session = require("express-session");
-const SQLiteStore = require("connect-sqlite3")(session);
+
 const Database = require("better-sqlite3");
+const SQLiteSessionStore = require("./sqlite-session-store.cjs");
 const bcrypt = require("bcryptjs");
 const multer = require("multer");
 const helmet = require("helmet");
