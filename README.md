@@ -1,3 +1,39 @@
+# Pusthora
+
+**A simple, organized, and personal PDF reading workspace.**
+
+## About the Project
+
+Pusthora is a locally hosted PDF management and reading application designed to make organizing and accessing documents simple and convenient.
+
+It provides a clean, minimal interface where users can upload PDFs, organize them into customizable workspaces, and continue reading from where they left off. With a focus on simplicity, privacy, and usability, Pusthora keeps document management straightforward.
+
+All PDF files and application data are stored locally on the host computer, giving users control over their documents.
+
+## Features
+
+- **PDF Library** — Upload, browse, search, and manage PDF documents in one place.
+- **Custom Workspaces** — Organize documents into separate workspaces.
+- **Reading Progress** — Automatically save reading positions for each PDF, including workspace-specific progress.
+- **PDF Navigation** — Navigate documents through an intuitive reading interface.
+- **Thumbnails** — Quickly identify documents using PDF previews.
+- **Drag-and-Drop Organization** — Arrange documents in a preferred order.
+- **Dashboard** — View library statistics, recently opened documents, and workspaces.
+- **Local Storage** — Keep PDFs and application data on your own computer.
+- **Private Network Access** — Access your library across your devices through a private Tailscale network.
+
+## Technology Stack
+
+- **Frontend:** React, Vite, PDF.js
+- **Backend:** Node.js, Express
+- **Database:** SQLite
+- **Authentication:** Session-based authentication
+- **Network Access:** Tailscale
+
+## Project Goal
+
+The goal of Pusthora is to provide a lightweight and intuitive alternative to complicated document management systems, making it easier to upload, organize, access, and read PDFs in one place.
+
 ## Installation & Setup
 
 Follow these steps to install and run Pusthora on your computer.
