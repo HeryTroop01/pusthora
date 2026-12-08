@@ -296,10 +296,7 @@ app.use(express.json({
 
 app.use(
   session({
-    store: new SQLiteStore({
-      db: "sessions.sqlite",
-      dir: DATA
-    }),
+    store: new SQLiteSessionStore(db),
 
     secret: process.env.SESSION_SECRET,
 
